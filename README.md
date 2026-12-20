@@ -1,8 +1,8 @@
 # Wi-Fi Dies, One Sentence: The Funny Backup Plan
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--quiet--pika--28--9142--wi--fi--dies--one--sentence--the--ae9686d8-blue)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Richat1801%2Fu--quiet--pika--28--9142--wi--fi--dies--one--sentence--the--ae9686d8--entry-black)](https://github.com/Richat1801/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8-entry)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![make.fun · u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
+[![rank](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/Richat1801/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8-entry/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
+[![reward](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/Richat1801/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8-entry/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 
 An entry for the make.fun bounty
 [u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8):
